@@ -1,0 +1,71 @@
+@startuml paketdiagramm
+
+title EZS-2026-F – Softwarearchitektur
+
+top to bottom direction
+skinparam packageStyle folder
+skinparam shadowing false
+skinparam linetype polyline
+skinparam nodesep 35
+skinparam ranksep 45
+
+package "Core" {
+  package "main\nInitialisierung, uiTask" as main
+  package "ui\nAnzeige und Statusvisualisierung" as ui
+  package "display\nDisplay-Anbindung" as display
+  package "rotary_encoder\nBedieneingabe (inputTask)" as rotary
+  package "motor_task\nBefehlsverarbeitung (motorTask)" as motor_task
+  package "motor\nKommutierung, PWM, Schutzfunktionen" as motor
+  package "CubeMX-Systemcode\nZeitbasis, System-ISRs, RTOS-Hooks" as cubemx
+}
+
+package "Middlewares / Third_Party" {
+  package "LVGL\nv9.2.2" as lvgl
+  package "FreeRTOS\n+ CMSIS-RTOS2-Adapter" as freertos
+}
+
+package "Drivers" {
+  package "BSP Nucleo" as bsp
+  package "STM32F4xx HAL/LL" as hal
+  package "CMSIS-Core / Device" as cmsis
+}
+
+main ..> ui
+main ..> display
+main ..> rotary
+main ..> motor_task
+main ..> motor
+main ..> cubemx
+main ..> lvgl
+main ..> freertos
+main ..> bsp
+main ..> hal
+main ..> cmsis
+
+ui ..> lvgl
+ui ..> motor
+ui ..> rotary
+
+display ..> lvgl
+display ..> hal
+
+rotary ..> motor_task
+rotary ..> motor
+rotary ..> freertos
+rotary ..> hal
+
+motor_task ..> motor
+motor_task ..> freertos
+
+motor ..> hal
+motor ..> cmsis
+
+cubemx ..> motor
+cubemx ..> freertos
+cubemx ..> hal
+cubemx ..> cmsis
+
+bsp ..> hal
+hal ..> cmsis
+
+@enduml

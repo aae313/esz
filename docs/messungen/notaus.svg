@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 312" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">
+<rect width="960" height="312" fill="#fcfcfb"/>
+<text x="16" y="24" font-size="15" font-weight="600" fill="#0b0b0b">Notaus, 286 U/min</text>
+<text x="16" y="42" fill="#52514e">B1 fällt bei 0. Alle sechs Signale sind 2 µs später aus. Abtastzeit 1 µs.</text>
+<path d="M144.4 58V273" stroke="#eceae5"/>
+<text x="144.4" y="288" text-anchor="middle" fill="#52514e">-200</text>
+<path d="M321.2 58V273" stroke="#eceae5"/>
+<text x="321.2" y="288" text-anchor="middle" fill="#52514e">-100</text>
+<path d="M498.0 58V273" stroke="#b5b4ad"/>
+<text x="498.0" y="288" text-anchor="middle" fill="#52514e">0</text>
+<path d="M674.8 58V273" stroke="#eceae5"/>
+<text x="674.8" y="288" text-anchor="middle" fill="#52514e">100</text>
+<path d="M851.6 58V273" stroke="#eceae5"/>
+<text x="851.6" y="288" text-anchor="middle" fill="#52514e">200</text>
+<text x="940" y="305" text-anchor="end" fill="#52514e">Zeit in µs</text>
+<path d="M56 65H498.0V82H940.0V82H56Z" fill="#52514e" fill-opacity="0.15"/>
+<path d="M56 65H498.0V82H940.0" fill="none" stroke="#52514e" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="46" y="78" text-anchor="end" font-weight="600" fill="#0b0b0b">B1</text>
+<path d="M56 95H73.7V112H123.2V95H162.1V112H940.0V112H56Z" fill="#2a78d6" fill-opacity="0.15"/>
+<path d="M56 95H73.7V112H123.2V95H162.1V112H940.0" fill="none" stroke="#2a78d6" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="46" y="108" text-anchor="end" font-weight="600" fill="#0b0b0b">UH</text>
+<path d="M56 142H940.0V142H56Z" fill="#2a78d6" fill-opacity="0.15"/>
+<path d="M56 142H940.0" fill="none" stroke="#2a78d6" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="46" y="138" text-anchor="end" font-weight="600" fill="#0b0b0b">UL</text>
+<path d="M56 172H211.6V155H250.5V172H300.0V155H338.9V172H388.4V155H427.3V172H476.8V155H501.5V172H940.0V172H56Z" fill="#eb6834" fill-opacity="0.15"/>
+<path d="M56 172H211.6V155H250.5V172H300.0V155H338.9V172H388.4V155H427.3V172H476.8V155H501.5V172H940.0" fill="none" stroke="#eb6834" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="46" y="168" text-anchor="end" font-weight="600" fill="#0b0b0b">VH</text>
+<path d="M56 202H940.0V202H56Z" fill="#eb6834" fill-opacity="0.15"/>
+<path d="M56 202H940.0" fill="none" stroke="#eb6834" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="46" y="198" text-anchor="end" font-weight="600" fill="#0b0b0b">VL</text>
+<path d="M56 232H940.0V232H56Z" fill="#1baf7a" fill-opacity="0.15"/>
+<path d="M56 232H940.0" fill="none" stroke="#1baf7a" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="46" y="228" text-anchor="end" font-weight="600" fill="#0b0b0b">WH</text>
+<path d="M56 245H501.5V262H940.0V262H56Z" fill="#1baf7a" fill-opacity="0.15"/>
+<path d="M56 245H501.5V262H940.0" fill="none" stroke="#1baf7a" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="46" y="258" text-anchor="end" font-weight="600" fill="#0b0b0b">WL</text>
+</svg>

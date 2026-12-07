@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 282" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">
+<rect width="960" height="282" fill="#fcfcfb"/>
+<text x="16" y="24" font-size="15" font-weight="600" fill="#0b0b0b">PWM am High-Side-Signal, 286 U/min</text>
+<text x="16" y="42" fill="#52514e">Periode 50,00 µs, Tastgrad 45,0 %. Abtastzeit 0,25 µs.</text>
+<path d="M56.0 58V243" stroke="#eceae5"/>
+<text x="56.0" y="258" text-anchor="middle" fill="#52514e">0</text>
+<path d="M203.3 58V243" stroke="#eceae5"/>
+<text x="203.3" y="258" text-anchor="middle" fill="#52514e">50</text>
+<path d="M350.7 58V243" stroke="#eceae5"/>
+<text x="350.7" y="258" text-anchor="middle" fill="#52514e">100</text>
+<path d="M498.0 58V243" stroke="#eceae5"/>
+<text x="498.0" y="258" text-anchor="middle" fill="#52514e">150</text>
+<path d="M645.3 58V243" stroke="#eceae5"/>
+<text x="645.3" y="258" text-anchor="middle" fill="#52514e">200</text>
+<path d="M792.7 58V243" stroke="#eceae5"/>
+<text x="792.7" y="258" text-anchor="middle" fill="#52514e">250</text>
+<path d="M940.0 58V243" stroke="#eceae5"/>
+<text x="940.0" y="258" text-anchor="middle" fill="#52514e">300</text>
+<text x="940" y="275" text-anchor="end" fill="#52514e">Zeit in µs</text>
+<path d="M56 82H71.5V65H137.8V82H218.8V65H285.1V82H366.1V65H432.4V82H513.5V65H579.8V82H660.8V65H727.1V82H808.1V65H874.4V82H940.0V82H56Z" fill="#2a78d6" fill-opacity="0.15"/>
+<path d="M56 82H71.5V65H137.8V82H218.8V65H285.1V82H366.1V65H432.4V82H513.5V65H579.8V82H660.8V65H727.1V82H808.1V65H874.4V82H940.0" fill="none" stroke="#2a78d6" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="46" y="78" text-anchor="end" font-weight="600" fill="#0b0b0b">UH</text>
+<path d="M56 112H940.0V112H56Z" fill="#2a78d6" fill-opacity="0.15"/>
+<path d="M56 112H940.0" fill="none" stroke="#2a78d6" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="46" y="108" text-anchor="end" font-weight="600" fill="#0b0b0b">UL</text>
+<path d="M56 142H940.0V142H56Z" fill="#eb6834" fill-opacity="0.15"/>
+<path d="M56 142H940.0" fill="none" stroke="#eb6834" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="46" y="138" text-anchor="end" font-weight="600" fill="#0b0b0b">VH</text>
+<path d="M56 155H940.0V172H56Z" fill="#eb6834" fill-opacity="0.15"/>
+<path d="M56 155H940.0" fill="none" stroke="#eb6834" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="46" y="168" text-anchor="end" font-weight="600" fill="#0b0b0b">VL</text>
+<path d="M56 202H940.0V202H56Z" fill="#1baf7a" fill-opacity="0.15"/>
+<path d="M56 202H940.0" fill="none" stroke="#1baf7a" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="46" y="198" text-anchor="end" font-weight="600" fill="#0b0b0b">WH</text>
+<path d="M56 232H940.0V232H56Z" fill="#1baf7a" fill-opacity="0.15"/>
+<path d="M56 232H940.0" fill="none" stroke="#1baf7a" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="46" y="228" text-anchor="end" font-weight="600" fill="#0b0b0b">WL</text>
+</svg>
